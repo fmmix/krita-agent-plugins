@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Script Bridge</title></head>
+<body>
+<h2>Script Bridge</h2>
+<p>Lets a program on this computer run Python scripts inside Krita, so that an agent can paint, build layers
+and save pictures by itself.</p>
+<p><b>What that means.</b> With this plugin switched on, anything on this computer that can write into the
+folder .krita_bridge of your home folder can run code inside Krita, as if it were typed into Krita's own
+Scripter (Tools &gt; Scripts &gt; Scripter). Switch it on only if you want that, and only on a computer whose
+programs you trust.</p>
+<ol>
+<li>Switch the plugin on: Settings &gt; Configure Krita &gt; Python Plugin Manager, tick "Script Bridge",
+restart Krita.</li>
+<li>Scripts are sent from the command line that comes with the plugin (bridge.py). Each script is run once and
+answered with what it printed.</li>
+<li>To pause it without restarting: untick Tools &gt; Scripts &gt; Run scripts sent by agents. While it is
+unticked, scripts are refused and not run. Krita remembers the choice.</li>
+</ol>
+<p>A script runs on Krita's own thread: Krita does not react until it has finished. If Krita seems frozen
+while an agent works, that is why.</p>
+</body>
+</html>

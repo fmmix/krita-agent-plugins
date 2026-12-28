@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=krita_bridge
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=Script Bridge
+Comment=Runs Python scripts that a program on this computer hands to Krita, so an agent can work in Krita by itself. Switch it on only if you want that.

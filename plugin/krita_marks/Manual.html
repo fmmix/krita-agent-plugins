@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Marks</title></head>
+<body>
+<h2>Marks</h2>
+<p>Paint on a picture to show an agent where you mean, and say in your own words what you mean.</p>
+<ol>
+<li>Open the panel: Settings &gt; Dockers &gt; Marks.</li>
+<li>"Open picture..." takes any picture and puts it into a new, unsaved document as a locked layer. The
+picture's file is never written. An agent can open a picture for you too, from the command line.</li>
+<li>Press a colour. That colour's layer becomes the one you paint on, and the brush takes the colour. Brushes,
+eraser and undo are Krita's own.</li>
+<li>Type a line beside each colour you used. The box below is for the whole picture.</li>
+<li>Press Send. A new folder is written with the picture as you marked it, one picture per colour, and your
+lines. Every send is a new folder; earlier ones stay.</li>
+</ol>
+<p>"Add to flip..." adds another picture as a layer to switch to, for example a photograph under a render.</p>
+<p>Six colours not enough, or you would rather name things in the layer list: any paint layer called
+"mark &lt;words&gt;" is sent too, with the words as its note.</p>
+<p>The tool passes on where the paint is and what you typed. It never decides what a mark means.</p>
+<p>The colours, where the folders go and the name written into them are in settings.json in the folder
+.krita_marks of your home folder. Every key is optional.</p>
+</body>
+</html>

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=krita_marks
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=Marks
+Comment=Paint marks on a picture, type a line per colour, and hand both to an agent as crops and words.
